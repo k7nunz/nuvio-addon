@@ -1,0 +1,9 @@
+{
+  "id": "com.projetos.youtube",
+  "version": "1.0.0",
+  "name": "Projetos YouTube",
+  "description": "Conecta capas de filmes a links do YouTube",
+  "resources": ["stream"],
+  "types": ["movie"],
+  "idPrefixes": ["tt"]
+}
